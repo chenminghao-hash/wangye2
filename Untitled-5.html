@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的兴趣爱好</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 微软雅黑, sans-serif;
+        }
+        body {
+            min-height: 100vh;
+            background: url("cmh.jpg") center/cover fixed no-repeat;
+            color: #fff;
+            padding: 50px 0;
+        }
+        /* 半透明遮罩（让文字更清晰） */
+        .page-wrap {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+        /* 标题区域 */
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        .page-title h1 {
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        .page-title p {
+            font-size: 14px;
+            color: #eee;
+            margin-top: 8px;
+        }
+		        .hobby-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        /* 兴趣卡片样式 */
+        .hobby-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .hobby-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .hobby-icon {
+            font-size: 30px;
+            color: #87ceeb;
+            margin-bottom: 15px;
+        }
+        .hobby-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .hobby-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #eee;
+        }
+		       .back-btn {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .back-btn a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 20px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .back-btn a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+    <!-- 引入图标（可选，让卡片更美观） -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<div class="page-wrap"> 
+<!-- 页面标题 -->
+    <div class="page-title">
+            <h1>我的兴趣小世界</h1>
+            <p>那些让生活变有趣的小事</p>
+        </div>
+
+        <!-- 兴趣卡片区域 -->
+        <div class="hobby-container">
+            <!-- 兴趣1：摄影 -->
+            <div class="hobby-card">
+                <div class="hobby-icon">
+                    <<i class="fas fa-camera"></</i>
+                </div>
+                <h3>摄影</h3>
+                <p>喜欢记录生活里的瞬间，比如傍晚的天空、路边的花，还有朋友的笑脸。最常用的是手机，偶尔会借相机拍风景~</p>
+            </div>
+
+            <!-- 兴趣2：听歌 -->
+            <div class="hobby-card">
+                <div class="hobby-icon">
+                    <<i class="fas fa-music"></</i>
+                </div>
+                <h3>听歌</h3>
+                <p>偏爱温柔治愈的旋律，写作业或者发呆的时候都会放歌。最近喜欢的风格是民谣和轻音乐，歌单里存了好多宝藏歌曲~</p>
+            </div>
+			       <div class="hobby-card">
+                <div class="hobby-icon">
+                    <<i class="fas fa-walking"></</i>
+                </div>
+                <h3>排球</h3>
+                <p>我从高中开始接触排球,从此便结下了不解之缘。目前我在队伍中担任自由人的身份,欢迎各位热衷排球的uu找我玩!
+					<img src="544BC91DD3B54D4C0FA6A88EFE48471A.png" width="300" height="400" alt=""/> </p>
+            </div>
+
+            <!-- 兴趣4：看剧 -->
+            <div class="hobby-card">
+                <div class="hobby-icon">
+                    <<i class="fas fa-film"></</i>
+                </div>
+                <h3>看剧</h3>
+                <p>喜欢轻松的治愈系作品，不管是动漫还是电视剧，只要剧情温暖就会追。周末的时候会窝在沙发上，配一杯奶茶看一下午~</p>
+            </div>
+        </div>
+
+        <!-- 返回按钮 -->
+        <div class="back-btn">
+            <a href="index.html">返回个人主页</a>
+        </div>
+</div>
+</body>
+</html>

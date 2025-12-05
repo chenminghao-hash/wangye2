@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        /* 基础重置（初学者常用简单写法） */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 宋体, 微软雅黑;
+        }
+        body {
+            background: url("开头背景.jpg") center/cover fixed;
+            color: #333;
+            padding-bottom: 60px; /* 给底部导航留空间 */
+        }
+        /* 半透明遮罩（保留但简化） */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.7);
+            z-index: 1;
+        }
+        /* 内容容器 */
+		        /* 内容容器 */
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+        /* 标题区域 */
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+        .title h1 {
+            font-size: 28px;
+            color: #222;
+        }
+        .title p {
+            font-size: 14px;
+            color: #666;
+            margin-top: 8px;
+        }
+        /* 个人信息卡片 */
+        .profile-card {
+            display: flex;
+            flex-wrap: wrap; /* 适配小屏幕 */
+            gap: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px #ccc; /* 简单阴影 */
+            margin-bottom: 30px;
+        }
+		       .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 3px solid #e0e0e0;
+            overflow: hidden;
+        }
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .profile-img p {
+            text-align: center;
+            margin-top: 10px;
+            font-style: italic;
+            font-size: 14px;
+        }
+        .profile-text {
+            flex: 1;
+            min-width: 250px; /* 小屏幕时不挤 */
+        }
+        .profile-text h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        .profile-text p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #555;
+        }
+		        .footer-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #333;
+            padding: 12px 0;
+            text-align: center;
+        }
+        .footer-nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    
+    
+    <div class="overlay"></div>
+    <div class="container">
+        <!-- 标题 -->
+        <div class="title">
+            <h1>我的个人空间</h1>
+            <p>记录生活的小角落</p>
+        </div>
+
+        <!-- 个人信息卡片 -->
+        <div class="profile-card">
+            <div class="profile-img">
+               
+              <p>This is me</p>
+            </div>
+            <div class="profile-text">
+               <img src="我的自拍.jpg" width="300" height="400" alt=""/>
+<h2>关于我</h2>
+                <p>大家好！我是一名普通的计算机学生，平时喜欢听歌、看电影，偶尔也会出门走走，拍一拍好看的天空。</p>
+                <p>这是我第一次尝试做自己的个人主页，希望能记录下生活里的小美好~</p>
+            </div>
+        </div>
+
+        <!-- 兴趣爱好模块 -->
+        <div class="hobbies">
+			
+           > <img src="FAD14846D16BBBCA944419D3E6320045.png" width="300" height="400" alt=""/>   <img src="833D1A55C1F0E50AC1DF85DA26A0ACE5.png" width="300" height="400" alt=""/>
+	    <img 
+			 src="3EB63A6698C53FAAEAFB382E4E1DE74B.png" alt="" width="400" height="400" /> </div>
+		   <div class="back-btn">
+            <a href="index.html">返回个人主页</a>  
+	</div>
+</div>
+</body>
+</html>
+
+		 

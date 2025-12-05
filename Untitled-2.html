@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的学校时光 - 高中&大学</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* 头部导航 */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        /* 主体内容 */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .school-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+        }
+     
+		   .school-title {
+            color: #3498db;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .school-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .school-img {
+            flex: 1;
+            min-width: 300px;
+        }
+        .school-img img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .school-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        .info-item {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        .info-item strong {
+            color: #2c3e50;
+        }
+        /* 底部 */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+		        @media (max-width: 768px) {
+            .school-content {
+                flex-direction: column;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .school-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部 -->
+    <header>
+        <h1>我的学校时光</h1>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 高中板块 -->
+        <section class="school-card">
+            <h2 class="school-title">我的高中：襄阳市第五中学</h2>
+            <div class="school-content">
+                <div class="school-img">
+                    <!-- 替换为你的高中图片（可本地上传或用网络图片） -->
+                      <img src="襄阳五中.jpg" alt="高中校园">
+				</div>
+              <div class="school-info">
+                    <div class="info-item"><strong>学校地址：</strong>湖北省襄阳市樊城区邓城大道66号</div>
+                    <div class="info-item"><strong>就读时间：</strong>2022年9月 - 2025年6月</div>
+                    <div class="info-item"><strong>学校亮点：</strong>省级示范高中，师资力量雄厚，学风浓厚，高考升学率连续多年位居全市前列</div>
+                <div class="info-item"><strong>我的回忆：</strong>在这里度过了充实的三年，结识了志同道合的朋友，在老师的指导下明确了人生方向，留下了无数奋斗的足迹</div>
+				<img src="阳光.jpg" width="250" height="200" alt=""/> </div>
+             <img src="倒计时.png" width="250" height="200" alt=""/>  
+			</div>
+             </section>
+		      
+        <section class="school-card">
+          <h2 class="school-title">我的大学：华中科技大学</h2>
+            <div class="school-content">
+                <div class="school-img">
+                    <!-- 替换为你的大学图片（可本地上传或用网络图片） -->
+                    <img src="华科.png" alt="大学校园">
+                </div>
+                <div class="school-info">
+                    <div class="info-item"><strong>学校地址：</strong>湖北省武汉市洪山区珞喻路1037号</div>
+                    <div class="info-item"><strong>本科就读时间：</strong>2025年9月 - 2029年6月</div>
+					<div class="info-item"><strong>专业:</strong>计算机科学与技术</div>
+                    <div class="info-item"><strong>学校亮点：</strong>国家"双一流"建设高校，校园环境优美，学术氛围浓厚，社团活动丰富</div>
+                    <div class="info-item"><strong>我的成长：</strong>在这里,我感受到了游戏的学习氛围,感受到充盈的生活方式,也认识了来自五湖四海的朋友,相信四年之后,我将以崭新的姿态迎接未来的人生道路</div>
+                </div>
+            </div>
+      </section>
+</div>
+
+
+        <!-- 返回按钮 -->
+        <div class="back-btn">
+            <a href="index.html">返回个人主页</a>  
+	</div>
+</div>
+</body>
+</html>
